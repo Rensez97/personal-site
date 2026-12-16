@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "generated_by": "dlt -> dbt -> DuckDB, in a GitHub Action",
  "build": {
-  "sha": "95dcada32958888d42d52d7aca0aba471a0b1b3d",
-  "run_url": "https://github.com/Rensez97/personal-site/actions/runs/49390536217"
+  "sha": "141e21ccb3f40fc4fefafedc68dc4d8cd671a172",
+  "run_url": "https://github.com/Rensez97/personal-site/actions/runs/49832294983"
  },
  "hero": {
   "sql": "SELECT tool, stars\nFROM stars_current\nORDER BY stars DESC\nLIMIT 3;",
   "rows": [
    {
     "tool": "duckdb",
-    "stars": 43953
+    "stars": 44020
    },
    {
     "tool": "polars",
-    "stars": 40799
+    "stars": 40787
    },
    {
     "tool": "dbt",
-    "stars": 14287
+    "stars": 14297
    }
   ],
-  "elapsed_ms": 4
+  "elapsed_ms": 5
  },
  "stars": [
   {
    "tool": "duckdb",
-   "stars": 43953,
-   "fetched_on": "2026-12-14"
+   "stars": 44020,
+   "fetched_on": "2026-12-16"
   },
   {
    "tool": "polars",
-   "stars": 40799,
-   "fetched_on": "2026-12-14"
+   "stars": 40787,
+   "fetched_on": "2026-12-16"
   },
   {
    "tool": "dbt",
-   "stars": 14287,
-   "fetched_on": "2026-12-14"
+   "stars": 14297,
+   "fetched_on": "2026-12-16"
   },
   {
    "tool": "dlt",
-   "stars": 6213,
-   "fetched_on": "2026-12-14"
+   "stars": 6223,
+   "fetched_on": "2026-12-16"
   }
  ],
  "downloads_weekly": {
@@ -346,7 +346,8 @@
    "2026-12-11",
    "2026-12-12",
    "2026-12-13",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-16"
   ],
   "series": [
    {
@@ -500,7 +501,8 @@
      14278,
      14283,
      14287,
-     14287
+     14287,
+     14297
     ]
    },
    {
@@ -654,7 +656,8 @@
      6200,
      6203,
      6210,
-     6213
+     6213,
+     6223
     ]
    },
    {
@@ -808,7 +811,8 @@
      43999,
      43938,
      43968,
-     43953
+     43953,
+     44020
     ]
    },
    {
@@ -962,7 +966,8 @@
      40828,
      40826,
      40836,
-     40799
+     40799,
+     40787
     ]
    }
   ]
